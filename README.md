@@ -46,14 +46,14 @@ Monitoramento e a Integração com MySQL
 
 No menu do projeto, a opção “7 – Acessar Monitoramento de Placas” recupera os dados do Firebase, exibe para o usuário e armazena as informações no banco MySQL, completando o ciclo de monitoramento.
 
+
 Tecnologias Utilizadas
-Tecnologia / Ferramenta		Função
-ESP32-CAM / Arduino IDE		Captura e envio das imagens
-API PlateRecognizer			Leitura e reconhecimento da placa
-Firebase				Armazenamento de dados e autenticação
-MySQL				Banco de dados final para o sistema
-Flutter / Dart				Desenvolvimento do aplicativo 
-Visual Studio Code			Desenvolvimento e organização do projeto
+ESP32-CAM / Arduino IDE	-  Captura e envio das imagens
+API PlateRecognizer		   - 	Leitura e reconhecimento da placa
+Firebase			             -	 Armazenamento de dados e autenticação
+MySQL			                -	 Banco de dados final para o sistema
+Flutter / Dart			       -	 Desenvolvimento do aplicativo 
+Visual Studio Code		    - 	Desenvolvimento e organização do projeto
 
 
 
